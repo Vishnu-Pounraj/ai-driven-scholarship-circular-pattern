@@ -1,0 +1,1 @@
+# ai-driven-scholarship-circular-pattern
